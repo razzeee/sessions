@@ -124,4 +124,12 @@
             </description>
         </release>
     </releases>
+    <keywords>
+        <keyword>pomodoro</keyword>
+        <keyword>focus</keyword>
+        <keyword>productivity</keyword>
+        <keyword>timer</keyword>
+        <keyword>workinterval</keyword>
+        <keyword>concentrate</keyword>
+    </keywords>
 </component>
